@@ -8,22 +8,21 @@ show_toc: true
 
 Un prototype permet de **tester la perception, l'usabilité et le parcours utilisateur** d'une interface en amont du développement du produit final. Il donne vie à une idée ou à un concept tout en permettant d'adapter sa solution avant de consacrer beaucoup de temps et de budget à la production d'un produit fini.
 
-## 🤓 **Objectifs :**
+## **Objectifs**
 
-- ✅ Quels sont les différents niveaux de fidélité
-- ✅ Comprendre l'évolution de la basse à la haute fidélité
-- ✅ Distinguer wireframes, maquettes et prototypes
+- Quels sont les différents niveaux de fidélité
+- Comprendre l'évolution de la basse à la haute fidélité
+- Distinguer wireframes, maquettes et prototypes
 
 ![Image d'illustration prototype](images/illustration-prototype.png)
 
 ## 👉 Où commencer ?
 
-### Besoins utilisateurs > Récit utilisateur > Contenu > Wireframes > Maquettes > Prototypes
+**Besoins utilisateurs > Récit utilisateur > Contenu > Wireframes > Maquettes > Prototypes**
 
 ![From sketch to prototype](images/sketch-to-prototype.png)
 Qu'il s'agisse d'esquisses ou de prototypes, **les solutions designées doivent répondre aux besoins spécifiques des utilisateurs.** En ayant ces besoins en tête, il sera plus facile de commencer à matérialiser les différentes possibilités et interactions.
 
----
 
 ## La basse fidélité
 
@@ -33,7 +32,6 @@ Dès que vous vous sentez à l'aise avec certaines des solutions explorées, vou
 
 Les wireframes sont utiles pour valider les possibilités avant d'y consacrer trop d'efforts, en s'assurant qu'il s'agit d'un processus itératif à partir de zéro.
 
----
 
 ## Wireframes, Maquettes & Prototypes
 
@@ -49,7 +47,6 @@ Il en va de même pour la conception de sites Web et d'applications.
 
 Un prototype basse fidélité, basé sur un wireframe par exemple, peut être utilisé pour effectuer des tests : il permet aux testeurs de se concentrer sur l'architecture et le contenu de l'interface, sans se préoccuper de l'aspect esthétique. Il s'agit d'un moyen rapide pour avoir des retours de vos utilisateurs et collaborateurs sur le produit, et facilite le processus itératif.
 
----
 
 ## La haute fidélité
 
